@@ -1,0 +1,12 @@
+{
+  "name": "КПТ/LAB — практика детской и подростковой КПТ",
+  "short_name": "КПТ/LAB",
+  "description": "Короткие практические уроки по детской и подростковой КПТ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ef",
+  "theme_color": "#f8f5ef",
+  "lang": "ru",
+  "orientation": "portrait-primary"
+}
+
